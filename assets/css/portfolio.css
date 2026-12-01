@@ -20,3 +20,5 @@
 
 /* Make resume access and experience links easy to recognize. */
 .nav-resume{color:var(--green);border-bottom:1px solid currentColor;padding-block:5px}.achievement-list a,.role-body>p a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.achievement-list a:hover,.role-body>p a:hover{text-decoration-thickness:2px}
+
+.project-link{color:var(--green);text-decoration:underline;text-underline-offset:4px;font-weight:500}.project-link:hover{text-decoration-thickness:2px}
