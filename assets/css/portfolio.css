@@ -17,3 +17,6 @@
 .portrait-frame img{position:absolute;width:142.857143%;height:142.857143%;max-width:none;left:-14.285714%;top:-16.071429%;object-position:center;filter:none;display:block}.portrait-composition:before{border-radius:100px 100px 6px 6px}.portrait-note{display:none}.hero-links{margin-top:20px}.site-header nav{gap:25px}
 @media(max-width:720px){.site-header nav{gap:14px}.nav-resume .file-label{display:none}.portrait-frame{border-radius:40px 40px 4px 4px}.achievement-list{padding-left:1.1rem}.achievement-list li+li{margin-top:15px}}
 @media(max-width:390px){.site-header nav{gap:10px;font-size:.75rem}}
+
+/* Make resume access and experience links easy to recognize. */
+.nav-resume{color:var(--green);border-bottom:1px solid currentColor;padding-block:5px}.achievement-list a,.role-body>p a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.achievement-list a:hover,.role-body>p a:hover{text-decoration-thickness:2px}
