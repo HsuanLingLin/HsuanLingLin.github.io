@@ -1,2 +1,6 @@
 ### MAC ###
 **/.DS_Store
+
+# Generated website and isolated publication checkout
+dist/
+.site-publish/
