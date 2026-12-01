@@ -1,20 +1,25 @@
 # Hsuan-Ling Lin · Personal website
 
-A responsive, static portfolio based on the 2026 resume. Plain HTML and CSS; no JavaScript or framework is required.
+A responsive, static portfolio built with HTML and CSS. No application framework or JavaScript is required in the browser.
 
 ## Preview
 
-Run `python3 -m http.server 8080` from this folder and open http://localhost:8080.
+Run `python3 -m http.server 8080` from this folder, then open http://localhost:8080.
 
-## Build
+## Build and hosting
 
-Run `node build.mjs` to copy the five website files into `dist/`. The root `index.html` also works directly with GitHub Pages. Google Fonts are optional; system sans-serif fonts are the fallback.
+Run `node build.mjs` to recreate the generated `dist/` folder. GitHub Pages serves the same static files directly from the repository root; `.nojekyll` skips Jekyll processing. The private Sites preview uses `dist/` through `.openai/hosting.json`.
 
-## Edit
+## Files to edit
 
-- `index.html`: experience, selected work, education, and contact links.
-- `assets/css/portfolio.css`: colors, type, responsive layouts, and print styles.
-- `images/hsuanlinglin-working.jpeg`: portrait.
-- `files/Resume_HsuanLingLin_2026.pdf`: downloadable resume.
+- `index.html`: introduction, experience, selected work, education, and contact links.
+- `assets/css/portfolio.css`: shared styling, responsive layouts, and the profile photo crop.
+- `assets/monogram.svg`: favicon.
+- `images/hsuanlinglin-working.jpeg`: original profile photo.
+- `files/Resume_HsuanLingLin_2026.pdf`: current downloadable resume.
+- `project/`: four earlier project articles and their referenced images, with an archive index. Their existing public URLs are preserved.
+- `404.html`, `robots.txt`, and `sitemap.xml`: navigation fallback and search engine metadata.
 
-Existing project pages and assets from the previously published site are preserved alongside this homepage. They are not dependencies of the redesigned page.
+Google Fonts are optional; system sans-serif fonts are the fallback. The previous Hugo/Wowchemy theme, CMS, generated feeds and taxonomy pages, duplicate assets, and editor settings have been removed. Earlier versions remain available in Git history.
+
+`dist/` and `.site-publish/` are generated locally and excluded from Git. Do not edit them directly.

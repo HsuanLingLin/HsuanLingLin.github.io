@@ -4,3 +4,7 @@
 # Generated website and isolated publication checkout
 dist/
 .site-publish/
+
+# Local editor and obsolete generator state
+/.idea/
+/.hugo_build.lock
